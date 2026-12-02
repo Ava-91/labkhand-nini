@@ -6,7 +6,7 @@ A beginner-friendly first demo of the لبخند نینی shop, built with Next.
 
 1. Copy `.env.example` to `.env.local`.
 2. Set `STRAPI_URL` and a long random `AUTH_SECRET`.
-3. Run `npm install`, then `npm run dev`.
+3. Run `npm ci`, then `npm run dev`.
 4. Open http://localhost:3000.
 
 ## Useful commands
