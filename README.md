@@ -20,7 +20,7 @@ labkhand-nini/
 ```powershell
 Set-Location frontend
 Copy-Item .env.example .env.local
-npm install
+npm ci
 npm run dev
 ```
 
@@ -33,7 +33,7 @@ Use Node.js 20–24 and a running PostgreSQL server. Create a local database nam
 Set-Location backend
 Copy-Item .env.example .env
 # Edit backend/.env locally: set DATABASE_PASSWORD and replace every placeholder secret.
-npm install
+npm ci
 npm run develop
 ```
 
